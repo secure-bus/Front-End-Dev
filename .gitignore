@@ -1,0 +1,9 @@
+# Vagrant specific files
+.vagrant/
+
+# Node modules, which should be installed by `npm install` in the VM
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
